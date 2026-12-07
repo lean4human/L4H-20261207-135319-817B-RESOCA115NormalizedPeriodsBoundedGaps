@@ -24,6 +24,30 @@
           "value": "判定一个固定的间隙界是否能覆盖正整数中任意远处的区间。"
         }
       },
+      "review": {
+        "boundary_cases": "The quantifier j<L makes the interval exactly L consecutive positive integers. L=1 tests every singleton, and n=1 is included. The excluded zero cannot witness a missing positive member.",
+        "correspondence": {
+          "conclusion": "Conditional on a missing positive normalized period, one positive length L must work for all positive starting points n. Each interval [n,n+L) must contain at least one member of H.",
+          "correspondence": "The period predicate requires a positive return of both layers of one initial pair, with every strictly smaller positive return ruled out. Different period values may be realized by different configurations. Conditional on a missing positive normalized period, one positive length L must work for all positive starting points n. Each interval [n,n+L) must contain at least one member of H.",
+          "definitions": "The pair of functions on ℤ stores past and current bits. Taking XOR with the old past bit implements (1), and ¬center ∨ (left ∧ ¬right) has outputs 0,1,1,1,0,0,1,1 on neighborhoods 111 through 000 as in Table 1.",
+          "hypotheses": "Both initial layers are finite: a lattice site belongs to the support exactly when its past or its current bit is true. The union being finite is equivalent to finiteness of each layer; later layers need not have finite support.",
+          "reviewer": "site-review-gvm50pjyekwOqFhK93YcNm9C3MN74kcJs-k6mhqAc4U",
+          "scope": "Question 3 follows the authors’ question whether H contains every positive integer. In the negative case they ask both about bounded gaps and about arbitrarily long intervals. This entry treats bounded gaps.",
+          "source_statement": "The operative sentence is taken from the specified clause of §3 on page 98; its model terms refer to equation (1), Table 1 and the definition of a period at the start of §3."
+        },
+        "dependencies": "The frozen target uses Mathlib function iteration, Boolean XOR, finite sets of lattice sites and natural-number arithmetic. No theorem establishing a period or a conjecture appears as a premise.",
+        "domains": "The lattice coordinate is an integer, cell values are Boolean, and periods are positive naturals realized by a pair with finite initial support. Conditional on a missing positive normalized period, one positive length L must work for all positive starting points n. Each interval [n,n+L) must contain at least one member of H.",
+        "evidence": {
+          "audit_sha256": "97e38468c23832677904f3c87c3c2ac21ba057181618b7bed438cd0d4b048c8d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1842acc02e24885e98af80b736ab53f9a8e54ee732b8693fe454435ac3d9fb61"
+        },
+        "nonvacuity": "The paper exhibits period 3 and hence 1 in H. The assumption concerns a missing positive member, and the demand for a common finite L is substantive over arbitrarily large n.",
+        "preparer": "site-publication-c2d52bee2cef9bf64fe4af6a47fbe08120d49d42",
+        "reviewer": "site-review-gvm50pjyekwOqFhK93YcNm9C3MN74kcJs-k6mhqAc4U",
+        "source_sha256": "d7a45d4a1f613fb684845251ac0425b8227875de3b059db0d24c996244605642",
+        "target_digest": "1a16155dc7769a61e939f45029be7a06623d1896bec16b9eb49b9c22b14e49e6"
+      },
       "source": {
         "authors": [
           "Enrico Formenti",
@@ -35,7 +59,7 @@
         "revision": "c2d52bee2cef9bf64fe4af6a47fbe08120d49d42",
         "sha256": "d7a45d4a1f613fb684845251ac0425b8227875de3b059db0d24c996244605642"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "1a16155dc7769a61e939f45029be7a06623d1896bec16b9eb49b9c22b14e49e6"
     }
   }
