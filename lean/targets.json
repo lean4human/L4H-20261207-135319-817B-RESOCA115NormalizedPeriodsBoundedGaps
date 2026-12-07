@@ -9,5 +9,34 @@
   "harness_revision": "66556b0dfdcccd410e160362aab8b2c16217be07",
   "repository": "lean4human/L4H-20261207-135319-817B-RESOCA115NormalizedPeriodsBoundedGaps",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Put H = {k ≥ 1 : 3k is a period}. If H omits a positive integer, is H syndetic? Equivalently, is there a positive length L such that every interval of L consecutive positive integers meets H?",
+          "title": "Formenti–Kamilya Question 3 on bounded gaps in the normalized periods of reversible elementary second order cellular automaton 115",
+          "value": "Determine whether a single finite gap bound applies uniformly to intervals arbitrarily far along the positive integers."
+        },
+        "zh": {
+          "statement": "令 H = {k ≥ 1 : 3k 是一个周期}。在 H 漏掉某个正整数的情形下，H 是否具有有界间隙，即是否存在正整数 L，使每个由 L 个连续正整数组成的区间都与 H 相交？",
+          "title": "Formenti–Kamilya 问题 3：可逆初等二阶元胞自动机 115的归一化周期间隙是否有界？",
+          "value": "判定一个固定的间隙界是否能覆盖正整数中任意远处的区间。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Enrico Formenti",
+          "Supreeti Kamilya"
+        ],
+        "locator": "§3, p. 98, Question 3, syndetic clause, after the definition of H and Question 1*.",
+        "path": "README.md",
+        "prior_credit": "Question 3 follows the authors’ question whether H contains every positive integer. In the negative case they ask both about bounded gaps and about arbitrarily long intervals. This entry treats bounded gaps.",
+        "revision": "c2d52bee2cef9bf64fe4af6a47fbe08120d49d42",
+        "sha256": "d7a45d4a1f613fb684845251ac0425b8227875de3b059db0d24c996244605642"
+      },
+      "state": "preparing",
+      "target_digest": "1a16155dc7769a61e939f45029be7a06623d1896bec16b9eb49b9c22b14e49e6"
+    }
+  }
 }
